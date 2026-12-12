@@ -23,9 +23,6 @@ website:
         href: "https://www.github.com/morrisLuke"
       - text: "{{< iconify fa6-brands:bluesky >}}"
         href: "https://bsky.app/profile/lukesmorris.com"
-      - text: "{{< iconify fa6-brands:mastodon >}}"
-        href: "https://rstats.me/@luke_morris"
-        rel: me
     google-analytics: "G-60SLVZ7V99"
     cookie-consent: true
 
