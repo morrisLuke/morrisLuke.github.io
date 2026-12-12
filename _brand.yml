@@ -37,8 +37,8 @@ typography:
   monospace:
     family: Space Mono
     size: 1em
-defaults:
-  bootstrap:
+defaults: 
+  #bootstrap
     # bootstrap variable definitions
   quarto:
     format:
